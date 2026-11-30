@@ -8,6 +8,7 @@ date: 2015-04-30T22:39:46+00:00
 ## Meeting Minutes
 
 ### 2026
+* [October 27, 2026 Minutes](/2026/october-27-2026-rural-revival-minutes.pdf)
 * [August 25, 2026 Minutes](/2026/august-25-2026-rural-revival-minutes.pdf)
 * [July 28, 2026 Minutes](/2026/july-28-2026-rural-revival-minutes.pdf)
 * [June 24, 2026 Minutes](/2026/june-24-2026-rural-revival-minutes.pdf)
